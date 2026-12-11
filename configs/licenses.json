@@ -1,0 +1,22 @@
+{
+  "repo": "imaneman/vectora-configs",
+  "updated_at": "2026-12-11",
+  "licenses": [
+    {
+      "username": "imaneman",
+      "license_key": "VECTORA-IMANEMAN-OWNER5-2026M1-DFA2570E",
+      "tier": "OWNER",
+      "max_devices": 5,
+      "active": true,
+      "note": "Owner Multi-Device Master Key (Laptop + Desktop PC)"
+    },
+    {
+      "username": "imaneman",
+      "license_key": "VECTORA-IMANEMAN-PRO5-2026PC-A08BCDF4",
+      "tier": "PRO",
+      "max_devices": 5,
+      "active": true,
+      "note": "Backup Personal Multi-Device Key"
+    }
+  ]
+}
